@@ -46,7 +46,7 @@ cd web && npm run build
 
 ## 🚀 Aptimizer
 
-[Лаунчер и оптимизатор DCS World](https://github.com/mercooler666/Aptimizer/releases/latest) того же автора.
+[Менеджер модов и оптимизации DCS World](https://github.com/mercooler666/Aptimizer/releases/latest) того же автора.
 
 ---
 

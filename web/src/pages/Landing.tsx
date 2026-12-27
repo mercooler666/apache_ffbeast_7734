@@ -67,7 +67,7 @@ export function Landing() {
           </div>
           <button type="button" className="promo" onClick={() => document.getElementById('aptimizer')?.scrollIntoView({ behavior: 'smooth' })}>
             <img src="./assets/images/aptimizer.png" alt="" width="44" height="44" />
-            <span><b>Aptimizer, мой лаунчер DCS</b>Моды, чистка кэшей, ремонт и графика ›</span>
+            <span><b>Aptimizer для DCS World</b>Менеджер модов и оптимизации ›</span>
           </button>
         </div>
         <figure>
@@ -103,8 +103,8 @@ export function Landing() {
       </section>
 
       <section className="band light" id="aptimizer">
-        <h2>Aptimizer. Мой лаунчер для DCS.</h2>
-        <p className="sub">Бесплатно скачивается с GitHub, работает на Windows и удобен в VR.</p>
+        <h2>Aptimizer. Моды и оптимизация.</h2>
+        <p className="sub">Менеджер модов и оптимизации DCS World. Бесплатно скачивается с GitHub, работает на Windows и удобен в VR.</p>
         <img className="shot" src="./assets/landing/aptimizer.webp" alt="Главный экран Aptimizer с приложениями и виджетами" width="1146" height="870" loading="lazy" />
         <ul className="features">
           <li><b>Чистка</b>Кэши шейдеров и то, что съедает FPS.</li>
