@@ -39,6 +39,7 @@
 
 ```text
 python tools/build_templates.py <папка effect_profiles>   # пересобрать основы
+python tools/build_images.py <скриншот Aptimizer>        # картинки лендинга
 node tools/check_profiles.ts                              # проверить все самолёты и режимы
 cd web && npm run build
 ```
